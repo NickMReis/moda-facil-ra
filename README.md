@@ -44,12 +44,6 @@ A proposta consiste em permitir que o usuário visualize peças de roupa em um a
 - Android Studio
 - Realidade Aumentada (AR)
 
----
-
-> A estrutura pode variar conforme a organização do projeto.
-
----
-
 # 🚀 Desenvolvimento
 
 O projeto foi desenvolvido seguindo as seguintes etapas:
